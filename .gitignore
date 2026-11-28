@@ -1,0 +1,34 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# PyInstaller & build artifacts
+*.exe
+*.spec
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Generated app outputs & test artifacts
+eOkul_Hazir/
+eOkul_Raporu.txt
+*_selftest*.json
+
+# IDE / editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+Thumbs.db
+Desktop.ini
+.DS_Store
