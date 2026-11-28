@@ -11,7 +11,7 @@
     <img src="https://img.shields.io/badge/GUI-PyQt5-41CD52?logo=qt&logoColor=white" alt="PyQt5" />
     <img src="https://img.shields.io/badge/OpenCV-Y%C3%BCz%20Alg%C4%B1lama-5C3EE8?logo=opencv&logoColor=white" alt="OpenCV" />
     <img src="https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows&logoColor=white" alt="Windows" />
-    <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-0F766E" alt="MIT Lisansı" /></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL%20v3-0F766E" alt="GNU GPL v3 Lisansı" /></a>
   </p>
 </div>
 
@@ -81,6 +81,8 @@ eOkulResimKucultucu/
 ├── build_exe.py                              # PyInstaller tek dosya .exe derleme betiği
 ├── make_icon.py                              # Dairesel okul logosu PNG ve .ico üretici
 ├── requirements.txt                          # Python bağımlılıkları
+├── LICENSE                                   # GNU GPL v3 lisansı
+├── THIRD-PARTY-NOTICES.txt                   # 3. parti kütüphane ve okul logosu bildirimleri
 ├── assets/
 │   ├── app_icon.ico                          # Çok boyutlu Windows uygulama ikonu
 │   ├── app_icon.png                          # Uygulama ikonu (PNG)
@@ -91,6 +93,12 @@ eOkulResimKucultucu/
     └── screenshot.png                        # Arayüz ekran görüntüsü
 ```
 
+## İlgili Sürüm
+
+- C# (.NET 5.0 Windows Forms) sürümü: [elzmkavakli/eOkulResimKucultucuCS](https://github.com/elzmkavakli/eOkulResimKucultucuCS)
+
 ## Lisans
 
-Bu proje [MIT Lisansı](LICENSE) altında açık kaynak olarak sunulmaktadır.
+Bu proje, arayüz katmanında kullanılan **PyQt5** ile tam uyumluluk kapsamında **[GNU General Public License v3.0 (GPL-3.0)](LICENSE)** lisansı altında açık kaynak olarak sunulmaktadır.
+
+Üçüncü parti kütüphane lisansları ve Elazığ Gazi MTAL kurumsal logo bildirimleri için [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt) dosyasına bakabilirsiniz.

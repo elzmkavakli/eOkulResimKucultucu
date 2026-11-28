@@ -1,0 +1,43 @@
+THIRD-PARTY SOFTWARE NOTICES AND INSTITUTIONAL ASSET NOTICE
+===========================================================
+
+Elazığ Gazi MTAL — e-Okul Fotoğraf Küçültme ve Hazırlama Programı (Python)
+Copyright (c) 2026 Mehmet Kavaklı (MKAVAKLI-2026)
+
+This application is licensed under the GNU General Public License v3.0 (GPL-3.0).
+See the LICENSE file for the full license text.
+
+1. Third-Party Libraries & Models
+---------------------------------
+- PyQt5 (Riverbank Computing Limited)
+  License: GNU General Public License v3.0 (GPL-3.0)
+  https://www.riverbankcomputing.com/software/pyqt/
+
+- OpenCV / opencv-python
+  License: Apache License 2.0
+  https://opencv.org/license/
+
+- OpenCV Haar Cascade Frontal Face Model (assets/haarcascade_frontalface_default.xml)
+  Copyright (C) 2000, Intel Corporation, all rights reserved.
+  License: Intel License Agreement for Open Source Computer Vision Library
+  (Full notice preserved in the header of assets/haarcascade_frontalface_default.xml)
+
+- Pillow (PIL Fork)
+  License: MIT-CMU (Historical Permission Notice and Disclaimer)
+  https://github.com/python-pillow/Pillow/blob/main/LICENSE
+
+- NumPy
+  License: BSD 3-Clause License
+  https://numpy.org/doc/stable/license.html
+
+- PyInstaller (used for standalone Windows executable packaging)
+  License: GNU GPL v2 with Bootloader Exception
+  https://pyinstaller.org/en/stable/license.html
+
+2. Institutional Logo & Branding Notice
+---------------------------------------
+The Elazığ Gazi Mesleki ve Teknik Anadolu Lisesi (Gazi MTAL) emblem and
+derived icon assets (`assets/images.jpeg`, `assets/gazimtal_logo.png`,
+`assets/app_icon.png`, `assets/app_icon.ico`) represent institutional branding
+belonging to Elazığ Gazi MTAL. The GPL-3.0 license applies to the software
+source code and does not grant trademark or institutional endorsement rights.
